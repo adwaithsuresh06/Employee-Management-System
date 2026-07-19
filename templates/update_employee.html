@@ -1,0 +1,108 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-8" data-aos="zoom-in">
+
+        <div class="card shadow-lg">
+
+            <div class="card-header text-center">
+
+                <h2>
+
+                    <i class="fa-solid fa-user-pen"></i>
+
+                    Update Employee
+
+                </h2>
+
+                <p class="mb-0 text-white">
+
+                    Modify employee information and save the changes.
+
+                </p>
+
+            </div>
+
+            <div class="card-body">
+
+                <form method="POST">
+
+                    {% csrf_token %}
+
+                    <div class="mb-4">
+
+                        {{ form.as_p }}
+
+                    </div>
+
+                    <div class="text-center mt-4">
+
+                        <button type="submit"
+                                class="btn btn-warning btn-lg me-3">
+
+                            <i class="fa-solid fa-floppy-disk"></i>
+
+                            Update Employee
+
+                        </button>
+
+                        <a href="{% url 'employee_list' %}"
+                           class="btn btn-primary btn-lg me-3">
+
+                            <i class="fa-solid fa-users"></i>
+
+                            Employee List
+
+                        </a>
+
+                        <a href="{% url 'home' %}"
+                           class="btn btn-secondary btn-lg">
+
+                            <i class="fa-solid fa-house"></i>
+
+                            Home
+
+                        </a>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="card mt-5" data-aos="fade-up">
+
+    <div class="card-body">
+
+        <h4>
+
+            <i class="fa-solid fa-circle-info"></i>
+
+            Update Guidelines
+
+        </h4>
+
+        <ul class="text-white mt-3">
+
+            <li>Verify Employee ID before saving.</li>
+            <li>Use a valid email address.</li>
+            <li>Confirm department details.</li>
+            <li>Double-check salary before updating.</li>
+            <li>Only authorized administrators should update employee records.</li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+{% endblock %}

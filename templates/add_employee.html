@@ -1,0 +1,112 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-8" data-aos="zoom-in">
+
+        <div class="card shadow-lg">
+
+            <div class="card-header text-center">
+
+                <h2>
+
+                    <i class="fa-solid fa-user-plus"></i>
+
+                    Add New Employee
+
+                </h2>
+
+                <p class="mb-0 text-white">
+
+                    Enter the employee details below.
+
+                </p>
+
+            </div>
+
+            <div class="card-body">
+
+                <form method="POST">
+
+                    {% csrf_token %}
+
+                    <div class="mb-4">
+
+                        {{ form.as_p }}
+
+                    </div>
+
+                    <div class="text-center mt-4">
+
+                        <button type="submit"
+                                class="btn btn-success btn-lg me-3">
+
+                            <i class="fa-solid fa-floppy-disk"></i>
+
+                            Save Employee
+
+                        </button>
+
+                        <a href="{% url 'employee_list' %}"
+                           class="btn btn-primary btn-lg me-3">
+
+                            <i class="fa-solid fa-users"></i>
+
+                            Employee List
+
+                        </a>
+
+                        <a href="{% url 'home' %}"
+                           class="btn btn-secondary btn-lg">
+
+                            <i class="fa-solid fa-house"></i>
+
+                            Home
+
+                        </a>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="card mt-5" data-aos="fade-up">
+
+    <div class="card-body">
+
+        <h4>
+
+            <i class="fa-solid fa-circle-info"></i>
+
+            Instructions
+
+        </h4>
+
+        <ul class="text-white mt-3">
+
+            <li>Employee ID should be unique.</li>
+
+            <li>Enter a valid email address.</li>
+
+            <li>Provide the correct phone number.</li>
+
+            <li>Select the appropriate department.</li>
+
+            <li>Salary should be entered as a numeric value.</li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+{% endblock %}

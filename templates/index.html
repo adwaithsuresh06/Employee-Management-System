@@ -1,0 +1,428 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<style>
+
+/* Home Page Gradient Background */
+
+body{
+
+    background:
+    radial-gradient(circle at top left,#60a5fa,transparent 35%),
+    radial-gradient(circle at bottom right,#a78bfa,transparent 35%),
+    linear-gradient(135deg,#020617,#1e40af,#2563eb);
+
+    background-size:400% 400%;
+
+    animation:bgMove 15s ease infinite;
+
+}
+
+
+
+@keyframes bgMove{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+
+
+
+.stat-card{
+
+    background:rgba(255,255,255,0.12);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    color:white;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+
+    transition:.3s;
+
+}
+
+
+
+.stat-card:hover{
+
+    transform:translateY(-10px);
+
+    background:rgba(255,255,255,.2);
+
+}
+
+
+
+.card{
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    color:white;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+
+}
+
+
+
+.text-gradient{
+
+    background:linear-gradient(
+        90deg,
+        #ffffff,
+        #93c5fd,
+        #c4b5fd
+    );
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+
+
+.icon-circle{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    background:white;
+
+    color:#2563eb;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:30px;
+
+}
+
+
+</style>
+
+
+
+<div class="row align-items-center mb-5">
+
+
+    <div class="col-lg-7" data-aos="fade-right">
+
+
+        <h1 class="display-3 fw-bold text-gradient">
+
+            Employee Management System
+
+        </h1>
+
+
+
+        <p class="lead mt-4 text-white">
+
+            Manage employees efficiently with a modern dashboard.
+            Add, view and maintain employee records with ease.
+
+        </p>
+
+
+
+
+        <div class="mt-4">
+
+
+            <a href="{% url 'employee_list' %}" 
+               class="btn btn-primary btn-lg me-3">
+
+
+                <i class="fa-solid fa-users"></i>
+
+                Employee List
+
+
+            </a>
+
+
+
+
+            <a href="{% url 'add_employee' %}" 
+               class="btn btn-success btn-lg">
+
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                Add Employee
+
+
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+    <div class="col-lg-5 text-center" data-aos="fade-left">
+
+
+        <i class="fa-solid fa-users-viewfinder"
+           style="font-size:220px;color:white;opacity:.9;"></i>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="row g-4 mt-3">
+
+
+    <div class="col-md-4" data-aos="zoom-in">
+
+
+        <div class="stat-card">
+
+
+            <div class="icon-circle">
+
+
+                <i class="fa-solid fa-users"></i>
+
+
+            </div>
+
+
+
+            <h2 class="mt-3">
+
+                Employees
+
+            </h2>
+
+
+
+            <p>
+
+                View all employee records.
+
+            </p>
+
+
+
+            <a href="{% url 'employee_list' %}" 
+               class="btn btn-light mt-2">
+
+                Open
+
+            </a>
+
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+    <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+
+
+        <div class="stat-card">
+
+
+            <div class="icon-circle">
+
+
+                <i class="fa-solid fa-user-plus"></i>
+
+
+            </div>
+
+
+
+            <h2 class="mt-3">
+
+                Add Employee
+
+            </h2>
+
+
+
+            <p>
+
+                Create new employee records.
+
+            </p>
+
+
+
+
+            <a href="{% url 'add_employee' %}" 
+               class="btn btn-success mt-2">
+
+                Add
+
+            </a>
+
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+
+    <div class="col-md-4" data-aos="zoom-in" data-aos-delay="400">
+
+
+        <div class="stat-card">
+
+
+            <div class="icon-circle">
+
+
+                <i class="fa-solid fa-lock"></i>
+
+
+            </div>
+
+
+
+            <h2 class="mt-3">
+
+                Admin Panel
+
+            </h2>
+
+
+
+            <p>
+
+                Manage employee database.
+
+            </p>
+
+
+
+            <a href="{% url 'admin_login_page' %}" 
+               class="btn btn-warning">
+
+                <i class="fa-solid fa-lock"></i>
+
+                Admin Panel
+
+            </a>
+
+
+
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card mt-5" data-aos="fade-up">
+
+
+    <div class="card-body">
+
+
+        <h2 class="mb-4">
+
+
+            <i class="fa-solid fa-circle-info"></i>
+
+            About This System
+
+
+        </h2>
+
+
+
+
+        <p>
+
+
+            This Employee Management System helps administrators manage
+            employee records quickly and efficiently. You can add, update,
+            delete and view employee information through a simple,
+            responsive and modern interface.
+
+
+        </p>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+
+<footer>
+
+
+    Developed using Django • Bootstrap 5 • Python
+
+
+</footer>
+
+
+
+{% endblock %}

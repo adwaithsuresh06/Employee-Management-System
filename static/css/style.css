@@ -1,0 +1,896 @@
+/* ==========================================
+   EMPLOYEE MANAGEMENT SYSTEM
+   PROFESSIONAL UI
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    min-height:100vh;
+
+    background:linear-gradient(-45deg,#0f172a,#1d4ed8,#2563eb,#38bdf8);
+
+    background-size:400% 400%;
+
+    animation:gradient 15s ease infinite;
+
+    overflow-x:hidden;
+
+}
+
+/* Animated Background */
+
+@keyframes gradient{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* ===========================
+NAVBAR
+=========================== */
+
+.navbar{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+border-bottom:1px solid rgba(255,255,255,.15);
+
+padding:15px 0;
+
+transition:.4s;
+
+}
+
+.navbar-brand{
+
+font-size:28px;
+
+font-weight:700;
+
+color:#fff !important;
+
+letter-spacing:1px;
+
+}
+
+.nav-link{
+
+color:white !important;
+
+margin-left:10px;
+
+padding:10px 18px !important;
+
+border-radius:10px;
+
+transition:.35s;
+
+font-weight:500;
+
+}
+
+.nav-link:hover{
+
+background:white;
+
+color:#2563eb !important;
+
+transform:translateY(-3px);
+
+}
+
+/* ===========================
+CONTAINER
+=========================== */
+
+.container{
+
+animation:fadeUp 1s;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+CARDS
+=========================== */
+
+.card{
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(18px);
+
+border:none;
+
+border-radius:25px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+transition:.4s;
+
+color:white;
+
+overflow:hidden;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 25px 45px rgba(0,0,0,.35);
+
+}
+
+.card-header{
+
+background:transparent;
+
+border:none;
+
+font-size:24px;
+
+font-weight:700;
+
+color:white;
+
+}
+
+.card-body{
+
+padding:30px;
+
+}
+
+/* ===========================
+HEADINGS
+=========================== */
+
+h1,h2,h3,h4,h5,h6{
+
+color:white;
+
+font-weight:700;
+
+}
+
+p{
+
+color:white;
+
+}
+
+label{
+
+font-weight:600;
+
+color:white;
+
+margin-bottom:8px;
+
+}
+
+/* ===========================
+BUTTONS
+=========================== */
+
+.btn{
+
+border-radius:50px;
+
+padding:12px 30px;
+
+font-weight:600;
+
+transition:.35s;
+
+border:none;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.btn:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 12px 25px rgba(0,0,0,.25);
+
+}
+
+.btn-primary{
+
+background:#2563eb;
+
+}
+
+.btn-success{
+
+background:#16a34a;
+
+}
+
+.btn-danger{
+
+background:#dc2626;
+
+}
+
+.btn-warning{
+
+background:#f59e0b;
+
+color:white;
+
+}
+
+.btn-secondary{
+
+background:#64748b;
+
+}
+
+/* ===========================
+FORMS
+=========================== */
+
+.form-control{
+
+padding:14px;
+
+border-radius:15px;
+
+border:none;
+
+box-shadow:none;
+
+transition:.35s;
+
+}
+
+.form-control:focus{
+
+box-shadow:0 0 18px rgba(37,99,235,.4);
+
+border:none;
+
+}
+
+.form-select{
+
+border-radius:15px;
+
+padding:14px;
+
+border:none;
+
+}
+
+.form-select:focus{
+
+box-shadow:0 0 18px rgba(37,99,235,.4);
+
+}
+
+/* ===========================
+INPUT GROUP
+=========================== */
+
+.input-group-text{
+
+border:none;
+
+background:white;
+
+border-radius:15px 0 0 15px;
+
+}
+
+/* ===========================
+LINKS
+=========================== */
+
+a{
+
+text-decoration:none;
+
+transition:.3s;
+
+}
+
+a:hover{
+
+opacity:.9;
+
+}
+
+/* ===========================
+IMAGES
+=========================== */
+
+img{
+
+max-width:100%;
+
+}
+
+.employee-image{
+
+width:70px;
+
+height:70px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:3px solid white;
+
+transition:.35s;
+
+}
+
+.employee-image:hover{
+
+transform:scale(1.1);
+
+}
+
+/* ===========================
+BADGES
+=========================== */
+
+.badge{
+
+padding:8px 14px;
+
+font-size:14px;
+
+border-radius:50px;
+
+}
+
+/* ===========================
+ALERTS
+=========================== */
+
+.alert{
+
+border:none;
+
+border-radius:18px;
+
+font-weight:500;
+
+}
+
+/* ===========================
+SHADOW
+=========================== */
+
+.shadow-lg{
+
+box-shadow:0 20px 45px rgba(0,0,0,.25)!important;
+
+}
+
+/* ===========================
+SPACING
+=========================== */
+
+.mt-40{
+
+margin-top:40px;
+
+}
+
+.mb-40{
+
+margin-bottom:40px;
+
+}
+
+.py-60{
+
+padding-top:60px;
+
+padding-bottom:60px;
+
+}
+/* ==========================================
+TABLE
+========================================== */
+
+.table{
+
+background:white;
+
+border-radius:20px;
+
+overflow:hidden;
+
+margin-top:20px;
+
+}
+
+.table thead{
+
+background:#2563eb;
+
+color:white;
+
+}
+
+.table thead th{
+
+padding:18px;
+
+border:none;
+
+}
+
+.table tbody td{
+
+padding:16px;
+
+vertical-align:middle;
+
+}
+
+.table tbody tr{
+
+transition:.3s;
+
+}
+
+.table tbody tr:hover{
+
+background:#e0f2fe;
+
+transform:scale(1.01);
+
+}
+
+/* ==========================================
+SEARCH BAR
+========================================== */
+
+.search-box{
+
+width:280px;
+
+border-radius:50px;
+
+padding:14px 22px;
+
+transition:.4s;
+
+}
+
+.search-box:focus{
+
+width:420px;
+
+}
+
+/* ==========================================
+DASHBOARD CARDS
+========================================== */
+
+.stat-card{
+
+padding:35px;
+
+border-radius:25px;
+
+text-align:center;
+
+color:white;
+
+transition:.4s;
+
+backdrop-filter:blur(20px);
+
+background:rgba(255,255,255,.12);
+
+box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+}
+
+.stat-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.stat-card i{
+
+font-size:50px;
+
+margin-bottom:15px;
+
+}
+
+.stat-card h2{
+
+font-size:40px;
+
+margin:10px 0;
+
+}
+
+.stat-card p{
+
+font-size:18px;
+
+}
+
+/* ==========================================
+LOADER
+========================================== */
+
+#loader{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:#0f172a;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+z-index:9999;
+
+transition:.5s;
+
+}
+
+/* ==========================================
+BUTTON RIPPLE
+========================================== */
+
+.btn{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.ripple{
+
+position:absolute;
+
+border-radius:50%;
+
+transform:scale(0);
+
+animation:ripple .6s linear;
+
+background:rgba(255,255,255,.6);
+
+pointer-events:none;
+
+}
+
+@keyframes ripple{
+
+to{
+
+transform:scale(4);
+
+opacity:0;
+
+}
+
+}
+
+/* ==========================================
+HOVER GLOW
+========================================== */
+
+.glow:hover{
+
+box-shadow:0 0 25px rgba(255,255,255,.4);
+
+}
+
+/* ==========================================
+FLOATING ICON
+========================================== */
+
+.icon-circle{
+
+width:75px;
+
+height:75px;
+
+border-radius:50%;
+
+background:white;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+margin:auto;
+
+font-size:34px;
+
+color:#2563eb;
+
+}
+
+/* ==========================================
+SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#dbeafe;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#2563eb;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#1d4ed8;
+
+}
+
+/* ==========================================
+FOOTER
+========================================== */
+
+footer{
+
+margin-top:60px;
+
+padding:25px;
+
+text-align:center;
+
+color:white;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+border-radius:20px;
+
+}
+
+/* ==========================================
+ANIMATIONS
+========================================== */
+
+.fade-in{
+
+animation:fadeIn 1s;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+.slide-up{
+
+animation:slideUp .8s;
+
+}
+
+@keyframes slideUp{
+
+from{
+
+transform:translateY(40px);
+
+opacity:0;
+
+}
+
+to{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+}
+
+/* ==========================================
+TEXT
+========================================== */
+
+.text-gradient{
+
+background:linear-gradient(90deg,#38bdf8,#ffffff);
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+}
+
+/* ==========================================
+RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+.navbar-brand{
+
+font-size:24px;
+
+}
+
+.search-box{
+
+width:100%;
+
+}
+
+.search-box:focus{
+
+width:100%;
+
+}
+
+.card{
+
+margin-bottom:20px;
+
+}
+
+.stat-card{
+
+margin-bottom:20px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+h1{
+
+font-size:32px;
+
+}
+
+h2{
+
+font-size:28px;
+
+}
+
+.table{
+
+font-size:14px;
+
+}
+
+.btn{
+
+width:100%;
+
+margin-bottom:10px;
+
+}
+
+.employee-image{
+
+width:55px;
+
+height:55px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.navbar-brand{
+
+font-size:22px;
+
+}
+
+.card-body{
+
+padding:20px;
+
+}
+
+}
+
+/* ==========================================
+END
+========================================== */
