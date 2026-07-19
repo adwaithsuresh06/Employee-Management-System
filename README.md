@@ -53,3 +53,21 @@ python manage.py runserver
 ## Author
 
 **Adwaith Suresh**
+
+## 📸 Project Screenshots
+
+### Login Page
+
+![Login](screenshots/login.png)
+
+### Dashboard
+
+![Dashboard](screenshots/home.png)
+
+### Employee List
+
+![Employee List](screenshots/employee_list.png)
+
+### Add Employee
+
+![Add Employee](screenshots/add_employee.png)
